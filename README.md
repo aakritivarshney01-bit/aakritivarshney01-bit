@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there 👋, I'm Aakriti Varshney  
 
-<!--
-**aakritivarshney01-bit/aakritivarshney01-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 A Student at **Aligarh Muslim University (AMU)**  
+💻 Passionate about **Web Development** & **Open Source**  
+🌱 Currently learning **HTMLand CSS, exploring new technologies  
+🤝 Open to collaborating on beginner-friendly open source projects  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Skills & Tools
+- **Languages**: C, C++, Python (basics), HTML, CSS,  
+- **Tools**: Git, GitHub,  
+- **Interests**: Web Development, Open Source Contributions, Problem Solving  
+
+---
+
+### 📫 How to reach me
+- ✉️ Email: [aakritivarshney01@gmail.com](mailto:aakritivarshney01@gmail.com)  
+- 🌍 Location: Aligarh, India  
+
+---
+
+⭐️ *“Code. Learn. Share. Grow.”*  
+
